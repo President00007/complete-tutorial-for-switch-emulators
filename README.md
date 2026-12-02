@@ -18,4 +18,4 @@ Nextendo is a new project that focuses on adding custom online servers connectiv
 
 [How to install Ryujinx](https://github.com/President00007/complete-tutorial-for-switch-emulators/blob/main/README-RYU-NEXTENDO.md)
 
-[How to install Citron](https://github.com/President00007/complete-tutorial-for-switch-emulators/blob/main/README-RYU-NEXTENDO.md)
+[How to install Citron](https://github.com/President00007/complete-tutorial-for-switch-emulators/blob/main/README-CITRON-NEXTENDO.md)
